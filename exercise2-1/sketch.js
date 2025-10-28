@@ -4,12 +4,16 @@ function setup(){
 }
 
 function draw(){
-    background(0)
+    if(mouseIsPressed ) {
+    fill(240,200,230);
+    background(0);
     circle(300,300, 400)
-    if(mouseIsPressed === true);
-    fill(0);
-        (mouseIsPressed === false);
+}
+    else{
         background(240,200,230);
+    fill(0);
+    circle(300,300, 400)
+ }
     }
 
 
